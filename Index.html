@@ -1,0 +1,116 @@
+ <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+
+<style>
+body {
+  margin:0;
+  font-family: sans-serif;
+  text-align:center;
+  color:white;
+}
+
+.slide {
+  height:100vh;
+  display:none;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+}
+
+.active { display:flex; }
+
+button {
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  font-size:18px;
+  margin-top:20px;
+}
+
+.s1{background:#ff758c;}
+.s2{background:#ff7eb3;}
+.s3{background:#ff6a88;}
+.s4{background:#ff5e62;}
+.s5{background:#ff9966;}
+.s6{background:#ffcc70;}
+.s7{background:#ff4e50;}
+
+.fade {
+  animation: fade 1s;
+}
+
+@keyframes fade {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="slide s1 active fade">
+<h1>Hey ❤️</h1>
+<p>Mujhe tujhse kuch kehna hai...</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide s2 fade">
+<h1>Jab tu mili...</h1>
+<p>Sab thoda special ho gaya 😌</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide s3 fade">
+<h1>Ab haal ye hai...</h1>
+<p>Tu meri habit ban gayi 💫</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide s4 fade">
+<h1>Sach bolu...</h1>
+<p>Tere bina sab incomplete lagta hai</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide s5 fade">
+<h1>Tu sirf pasand nahi...</h1>
+<p>Tu meri feeling ban chuki hai ❤️</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide s6 fade">
+<h1>Isliye aaj...</h1>
+<p>Main tujhe propose kar raha hu 💍</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide s7 fade">
+<h1>Will You Be Mine? ❤️</h1>
+<button onclick="yes()">YES 😍</button>
+<button onclick="no()">NO 😢</button>
+</div>
+
+<script>
+let current=0;
+let slides=document.querySelectorAll(".slide");
+
+function next(){
+  slides[current].classList.remove("active");
+  current++;
+  slides[current].classList.add("active");
+}
+
+function yes(){
+  alert("Yay ❤️ I Love You 😍");
+}
+
+function no(){
+  alert("Ek chance aur de de 😅❤️");
+}
+</script>
+
+</body>
+</html>
